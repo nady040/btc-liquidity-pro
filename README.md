@@ -1,0 +1,1 @@
+compare other global markets and tell syou nearest liquidity levels and predict the market
